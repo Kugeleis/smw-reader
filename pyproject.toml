@@ -56,7 +56,7 @@ dev = [
     "sphinx-autobuild>=2024.10.3",
     "sphinx-pyproject>=0.3.0", # Added for Sphinx configuration from pyproject.toml
     "toml>=0.10.2",
-    "generate-changelog>=0.16.0",
+    "generate-changelog>=0.17.0",
     "ipykernel>=7.0.1",
 ]
 
